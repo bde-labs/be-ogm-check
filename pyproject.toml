@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "be-ogm-check"
+version = "0.1.0"
+description = "Check one saved Belgian structured communication with modulo 97."
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["belgium", "ogm", "structured-communication", "modulo-97", "check-digit", "payment"]
+
+[project.scripts]
+be-ogm-check = "be_ogm_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/be-ogm-check"
+Issues = "https://github.com/bde-labs/be-ogm-check/issues"
+
+[tool.setuptools]
+packages = ["be_ogm_check"]
